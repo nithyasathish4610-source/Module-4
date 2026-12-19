@@ -25,3 +25,4 @@ print("Number of lines:", count)
 
 ## Result
 Thus, the Python program was successfully executed to count and display the number of lines in the story.txt file that do not start with the alphabet 'T'.
+#
